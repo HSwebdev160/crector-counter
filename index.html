@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Counter</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #10101c;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 400px;
+    padding: 30px;
+    background-color: #25253a;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #00d9ff;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    resize: none;
+    font-size: 16px;
+}
+
+#result {
+    color: white;
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+#warning {
+    color: red;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: #00d9ff;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+</style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Character Counter</h1>
+
+        <textarea 
+            id="message"
+            placeholder="Write your message..."
+            maxlength="200">
+        </textarea>
+
+        <p id="result">0</p>
+
+        <p id="warning"></p>
+
+        <button id="reset">Reset</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
